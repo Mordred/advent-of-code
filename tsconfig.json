@@ -1,15 +1,16 @@
 {
   "compilerOptions": {
-    "module": "esnext",
+    "module": "NodeNext",
     "target": "esnext",
     "noImplicitAny": false,
-    "moduleResolution": "node",
+    "moduleResolution": "nodenext",
     "noErrorTruncation": true,
     "esModuleInterop": true,
     "strict": true,
     "sourceMap": true,
     "noEmit": true,
     "allowImportingTsExtensions": true,
+    "types": ["node"],
     "paths": {
       "#aoc/*": [ "./*"]
     }
